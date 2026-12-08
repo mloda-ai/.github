@@ -14,6 +14,8 @@
 
   ## Quick Start
 
+  Requires Python 3.11 to 3.14.
+
   ```bash
   pip install mloda
 
