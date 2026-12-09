@@ -41,12 +41,6 @@
   - Framework-agnostic - Works with Pandas, Polars, Spark, and custom backends
   - Private - Runs on your infrastructure, no data leaves your systems
 
-  Project status (as of December 2026)
-
-  - Open source (Apache-2.0), with more than 60 releases, about 40 of them in the past year
-  - Maintained by Tom Kaltofen (@TomKaltofen, also @TKaltofen), with contributions from more than 50 outside contributors
-  - Details and contact: https://github.com/mloda-ai/mloda#project-status-and-maintainers
-
   Get Involved
 
   - Browse community plugins in the https://github.com/mloda-ai/mloda-registry
