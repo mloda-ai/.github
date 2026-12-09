@@ -43,7 +43,7 @@
 
   Project status
 
-  - Open source (Apache-2.0) since January 2025, with more than 60 releases as of December 2026
+  - Open source (Apache-2.0) since January 2025, with more than 60 releases as of December 2026, about 40 of them in the past year
   - Maintained by Tom Kaltofen (@TomKaltofen), with contributions from more than 50 outside contributors
   - Details and contact: https://github.com/mloda-ai/mloda#project-status-and-maintainers
 
