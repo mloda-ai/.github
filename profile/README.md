@@ -37,7 +37,7 @@
 
   - Declarative - AI agents describe data needs, mloda resolves execution
   - Plugin-based - Compose transformations without orchestration code
-  - Traceable - Full lineage from results back to source data
+  - Traceable - the open-source core maps each requested feature to its configured source columns (`mloda explain`, no run needed); the open-source extenders record runs as OpenLineage events (mloda-community-openlineage) and as OpenTelemetry spans and metrics (mloda-community-otel); the source-available mloda-enterprise adds column lineage and masking facets
   - Framework-agnostic - Works with Pandas, Polars, Spark, and custom backends
   - Private - Runs on your infrastructure, no data leaves your systems
 
