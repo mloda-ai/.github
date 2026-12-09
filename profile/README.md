@@ -37,14 +37,14 @@
 
   - Declarative - AI agents describe data needs, mloda resolves execution
   - Plugin-based - Compose transformations without orchestration code
-  - Traceable - `mloda explain` maps each feature to its configured source columns without a run; mloda-community-openlineage records runs as OpenLineage events; mloda-enterprise adds column lineage and masking facets
+  - Traceable - the open-source core maps each requested feature to its configured source columns (`mloda explain`, no run needed); the open-source mloda-community-openlineage extender records runs as OpenLineage events; the source-available mloda-enterprise adds column lineage and masking facets
   - Framework-agnostic - Works with Pandas, Polars, Spark, and custom backends
   - Private - Runs on your infrastructure, no data leaves your systems
 
-  Project status
+  Project status (as of December 2026)
 
-  - Open source (Apache-2.0) since January 2025, with more than 60 releases as of December 2026, about 40 of them in the past year
-  - Maintained by Tom Kaltofen (@TomKaltofen), with contributions from more than 50 outside contributors
+  - Open source (Apache-2.0) since January 2025, with more than 60 releases, about 40 of them in the past year
+  - Maintained by Tom Kaltofen (@TomKaltofen, also @TKaltofen), with contributions from more than 50 outside contributors
   - Details and contact: https://github.com/mloda-ai/mloda#project-status-and-maintainers
 
   Get Involved
